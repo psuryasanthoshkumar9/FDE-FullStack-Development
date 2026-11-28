@@ -95,3 +95,4 @@ This repository will be continuously updated with:
 
 ⭐ This repository represents my continuous learning journey in Full Stack Development and emerging technologies.
 
+Expanding my technical skills by learning Full Stack .NET Development, including C#, ASP.NET Core, Web API, SQL Server, and modern frontend technologies.
